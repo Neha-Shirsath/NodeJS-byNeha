@@ -30,3 +30,17 @@
 - Append file : appendFileSync(filename, content), appendFile()
 - Copy file : fs.cpSync("filename", "cpyfilename")
 - Delete file : fs.unlinkSync(filename)
+
+
+- Synchronous - Blocking Req - blocks event loop - slow downs server
+- use always asynchronous
+
+### Build HTTP Server
+- const http = require("http")
+- to create web server : http.createServer()
+- to handle it - process incoming request = callback function -
+- http.createServer(req, res() => {})
+- req - info about client(ip address, user, for wht request)
+
+- To run serevr - Port is needed - Listen to Port
+- server.listen(8000, () => {})
