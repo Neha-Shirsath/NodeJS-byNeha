@@ -71,3 +71,12 @@
 - Clean Code
 - without http creates server
 - but internally http is used
+
+
+### Versioning
+- Current Express version : ^5.3.0
+- last part -> 0 -> Minor Fix (optional)
+- middle part -> 3 -> Security Fix (Recommended Bug Fix)
+- First part -> Major & breaking update
+- carrot symbol "^" -> ^4 means keep 4 version as its dont change it  but 2nd and 3rd no can be updated
+- squigly line "~" -> ~5.3(keep both same) dont change 1st and 2nd nos but last can be updated
