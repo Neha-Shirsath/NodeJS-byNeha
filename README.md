@@ -63,3 +63,11 @@
 - HTTP PATCH : - Updates only the specified fields, leaving others unchanged, Only requires sending the changed fields, Can be thought of as "update and merge" (eg,  Updating a user's profile with only a new name using PATCH would only require sending the new name, leaving the email and address unchanged.)
 
 - HTTP DELETE : deleting data (eg, delete account)
+
+
+## Express Framework
+- In NodeJs code becomes confusing, have to write code for each url, method, have to write everything from scratch
+- Express solves this problem
+- Clean Code
+- without http creates server
+- but internally http is used
