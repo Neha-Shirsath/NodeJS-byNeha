@@ -44,3 +44,12 @@
 
 - To run serevr - Port is needed - Listen to Port
 - server.listen(8000, () => {})
+
+
+### Handlling URLs
+- URL - Uniform Resource Locator
+- http : No SSL certificate (less Secure)
+- https : SSL certificate (Secure) - encrypted
+- url has - Protocol | Domain | Path
+- Query Parameter - in url after "?".....
+- SERVER : Take request -> Parse URL(what user wants) -> Take data from databse -> Give to user

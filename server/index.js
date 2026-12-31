@@ -1,10 +1,24 @@
 const http = require("http");
 const fs = require("fs");
+const url = require("url");
 
 const myServer = http.createServer((req, res) => {
-    const log = `${Date.now()} : New request : ${req.url}\n`
+    const log = `${Date.now()} : New request : ${req.url}\n`;
+    
+    const myUrl = url.parse(req.url,true);
+    console.log(myUrl);
     fs.appendFile("log.txt", log , (err, data) => {
-        res.end("Hello from Server")
+        switch(myUrl.pathname){
+            case "/":
+                res.end("Home Page");
+                break;
+            case "/about":
+                const username= myUrl.query.myname;
+                res.end(`About Page - Hi ${username}`);
+                break;
+            default:
+                res.end("404 not found");
+        }
     });
 });
 
