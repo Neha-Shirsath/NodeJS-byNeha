@@ -3,7 +3,7 @@ const fs = require("fs");
 const url = require("url");
 
 const myServer = http.createServer((req, res) => {
-    const log = `${Date.now()} : New request : ${req.url}\n`;
+    const log = `${Date.now()} : New request : ${req.method} & ${req.url}\n`;
     
     const myUrl = url.parse(req.url,true);
     console.log(myUrl);

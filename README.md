@@ -53,3 +53,13 @@
 - url has - Protocol | Domain | Path
 - Query Parameter - in url after "?".....
 - SERVER : Take request -> Parse URL(what user wants) -> Take data from databse -> Give to user
+
+### HTTP Methods
+- HTTP GET : When you want to get some data from the server
+- HTTP POST : When you want send and mutate some data in server(eg forms, signup)
+
+- HTTP PUT : Requires sending the entire updated resource, even if only a few fields have changed, Can be thought of as "update and replace" (eg, Updating a user's profile with new name, email, and address using PUT would require sending all three fields, even if only the name changed.)
+
+- HTTP PATCH : - Updates only the specified fields, leaving others unchanged, Only requires sending the changed fields, Can be thought of as "update and merge" (eg,  Updating a user's profile with only a new name using PATCH would only require sending the new name, leaving the email and address unchanged.)
+
+- HTTP DELETE : deleting data (eg, delete account)

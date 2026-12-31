@@ -32,3 +32,7 @@
 1798691994271 : New request : /favicon.ico
 1798691999871 : New request : /about?myname=atharva
 1798691999931 : New request : /favicon.ico
+1798693837818 : New request : GET & /
+1798693838144 : New request : GET & /favicon.ico
+1798693866164 : New request : GET & /about?myname=Neha
+1798693866221 : New request : GET & /favicon.ico
