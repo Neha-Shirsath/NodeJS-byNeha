@@ -80,3 +80,11 @@
 - First part -> Major & breaking update
 - carrot symbol "^" -> ^4 means keep 4 version as its dont change it  but 2nd and 3rd no can be updated
 - squigly line "~" -> ~5.3(keep both same) dont change 1st and 2nd nos but last can be updated
+
+
+### REST API
+- Follows Client-Server Architecture
+- Respect HTTP methods
+- A RESTful API enables communication between clients and servers over HTTP using methods like GET, POST, PUT, and DELETE, typically exchanging data in JSON format.
+
+- An API is a communication interface, while a RESTful API is an API that follows REST principles and uses HTTP methods.
