@@ -88,3 +88,14 @@
 - A RESTful API enables communication between clients and servers over HTTP using methods like GET, POST, PUT, and DELETE, typically exchanging data in JSON format.
 
 - An API is a communication interface, while a RESTful API is an API that follows REST principles and uses HTTP methods.
+
+
+### Building REST API - JSON
+- GET /users - List all users in HTML
+- GET /api/users - List all users in JSON 
+- GET /users/1 - Get the user with ID 1
+- GET /users/2 - Get the user with ID 2
+- POST /users - Create new user
+- PATCH /users/1 - Edit the user with ID 1
+- DELETE /users/1 - Delete the user with ID 1
+- Dynamic Path Parameter : GET /users/:id
