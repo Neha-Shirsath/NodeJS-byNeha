@@ -8,8 +8,18 @@ const users = require("./MOCK_DATA.json");
 
 
 //Middleware - plugin
-app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
+
+app.use((req, res, next) => {
+    fs.appendFile("log.txt", `\n${Date.now()} - ${req.ip} - ${req.method} - ${req.path}` , (err, data) => {
+        next();
+    });
+});
+
+app.use((req, res, next) => {
+  console.log("Hello from Middleware 2");
+  next();
+});
 
 app.get("/users", (req, res) => {
     const html = `<ul>

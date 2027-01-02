@@ -99,3 +99,28 @@
 - PATCH /users/1 - Edit the user with ID 1
 - DELETE /users/1 - Delete the user with ID 1
 - Dynamic Path Parameter : GET /users/:id
+
+ 
+### Middleware 
+- r functions
+- Processes Request
+- runs during the request–response cycle and can modify req/res
+- checks everything safe
+- forwards req to serevr
+- servers ends data to client
+- if middleware identified there something odd with client it reverts back request
+- Middleware functions can perform the following tasks:
+ * Execute any code.
+ * Modify the request and response objects.
+ * End the request-response cycle.
+ * Pass control to the next middleware function.
+
+- app.use((req, res, next) => {
+  console.log('Time:', Date.now());
+  next();});
+- req is taken, holds response, next calls next middleware/route
+- always call "next()" it calls next route witgout it it only holds response
+
+- app.use(express.urlencoded({ extended: false }));
+- Built-in Middleware
+- reads data sent from an HTML form and makes it available inside req.body
