@@ -124,3 +124,11 @@
 - app.use(express.urlencoded({ extended: false }));
 - Built-in Middleware
 - reads data sent from an HTML form and makes it available inside req.body
+
+### Headers
+- Additional information(meta data) on packets
+- data about req and res
+- info may be IP adddress, content type, method, path, lang, etc
+- Custom header : res.setHeader("X-MyName", "Neha Sharma")
+- always add X to custom headers
+- Middlewares looks for Headers for Parsing

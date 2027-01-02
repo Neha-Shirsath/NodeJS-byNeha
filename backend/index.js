@@ -30,6 +30,7 @@ app.get("/users", (req, res) => {
 
 //Routes
 app.get("/api/users", (req, res) => {
+    res.setHeader("X-MyName", "Neha Sharma")
     return res.json(users);
 })
 
